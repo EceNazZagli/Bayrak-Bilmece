@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAYRAK BİLMECE ÇOCUK OYUNU</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-b from-sky-100 to-amber-50 flex items-center justify-center p-4">
+  <main class="w-full max-w-xl bg-white rounded-3xl shadow-xl p-8 text-center">
+
+   
+    <section id="start-screen">
+      <div class="space-y-6">
+        <h1 class="text-4xl font-extrabold text-sky-700">🌍 Bayrak Bilmece</h1>
+        <p class="text-lg text-slate-600">Bayrağı gör, hangi ülkenin olduğunu bul! 10 soru var.</p>
+        <button id="start-btn" class="bg-sky-500 hover:bg-sky-600 disabled:opacity-50 text-white text-2xl font-bold px-10 py-4 rounded-full shadow">Başla</button>
+        <p id="status" class="text-slate-500"></p>
+      </div>
+    </section>
+
+  
+    <section id="quiz-screen" hidden>
+      <div class="space-y-6">
+        <div class="flex justify-between items-start">
+          <div class="text-left">
+            <p id="question-count" class="text-lg font-bold text-sky-700"></p>
+            <p id="score" class="text-sm text-slate-500"></p>
+          </div>
+          <button id="next-btn" class="bg-amber-400 hover:bg-amber-500 disabled:opacity-40 text-white font-bold px-5 py-2 rounded-full">Atla →</button>
+        </div>
+        <img id="flag-image" alt="Bu hangi ülkenin bayrağı?" class="mx-auto h-48 rounded-xl shadow-md border border-slate-200">
+        <div id="options" class="flex flex-wrap justify-center gap-3"></div>
+        <p id="feedback" class="text-xl font-bold min-h-8"></p>
+      </div>
+    </section>
+
+  
+    <section id="result-screen" hidden>
+      <div class="space-y-6">
+        <p class="text-5xl">🏆</p>
+        <h2 id="result-text" class="text-3xl font-extrabold text-sky-700"></h2>
+        <button id="restart-btn" class="bg-sky-500 hover:bg-sky-600 text-white text-xl font-bold px-8 py-3 rounded-full shadow">Tekrar Oyna</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
